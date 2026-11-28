@@ -2,6 +2,10 @@
 
 A portfolio project for human-in-the-loop evaluation of language model responses. Compare two candidate answers, score them against a configurable rubric, record a preference and inspect aggregate quality metrics.
 
+## Interactive demo
+
+[Open the browser demo](https://veronickabyckowa-afk.github.io/llm-evaluation-platform/) (available after GitHub Pages is enabled). It runs locally in the visitor’s browser using localStorage, without a Python server. The full FastAPI/SQLite version below is separate. Use synthetic data and clear local reviews when finished.
+
 ## Features
 - Side-by-side comparison with custom evaluation criteria (1–5 scale).
 - Independent human preference, including ties and both-unacceptable outcomes.
